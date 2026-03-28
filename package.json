@@ -1,0 +1,44 @@
+{
+  "name": "@pulseprotocol/pulse-js",
+  "version": "0.1.1",
+  "description": "PULSE Protocol for JavaScript. Send semantic messages between JS, Python, Go and C# apps. Connect to Claude, GPT-4, Binance, Bybit in one line. HMAC-SHA256 signing, replay protection, zero dependencies. Node.js 18+ and browser.",
+  "main": "src/index.js",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "require": "./src/index.cjs"
+    }
+  },
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest-cli/bin/jest.js",
+    "test:watch": "node --experimental-vm-modules node_modules/jest-cli/bin/jest.js --watch"
+  },
+  "keywords": [
+    "pulse",
+    "protocol",
+    "ai",
+    "semantic",
+    "messaging",
+    "interoperability",
+    "webhook",
+    "agent",
+    "llm"
+  ],
+  "author": "PULSE Protocol <pulse@pulseprotocol.dev>",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pulseprotocolorg-cyber/pulse-js"
+  },
+  "homepage": "https://github.com/pulseprotocolorg-cyber/pulse-js",
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "jest": {
+    "transform": {}
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
